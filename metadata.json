@@ -1,0 +1,8 @@
+{
+  "name": "Sai Vineeth Education Institute",
+  "description": "Official school website, admissions inquiry portal, and role-based academic management system for Sai Vineeth Education Institute.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
